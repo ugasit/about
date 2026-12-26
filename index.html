@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Алексей Иванов — веб-разработчик</title>
+  <meta name="description" content="Личная страница: обо мне, проекты и полезные ссылки.">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="avatar.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" id="brand-name">Алексей Иванов</a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#about">О себе</a>
+        <a href="#projects">Проекты</a>
+        <a href="#links">Ссылки</a>
+      </nav>
+      <a class="header-cta" href="#contact">Связаться <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <p class="status" id="hero-status"></p>
+          <h1 class="hero-title" id="hero-name"></h1>
+          <p class="hero-role" id="hero-role"></p>
+          <p class="hero-tagline" id="hero-tagline"></p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">Смотреть проекты <span aria-hidden="true">↓</span></a>
+            <a class="btn btn-ghost" href="#contact">Написать <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <div class="hero-media reveal">
+          <div class="avatar-frame">
+            <img id="hero-avatar" src="avatar.png" alt="Аватар" width="360" height="360">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index">01 / О СЕБЕ</span>
+          <h2>Немного обо мне</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text reveal" id="about-text"></div>
+          <aside class="about-side reveal">
+            <div class="facts" id="about-facts"></div>
+            <div class="skills-block">
+              <h3 class="side-title">Стек и инструменты</h3>
+              <ul class="skills" id="about-skills"></ul>
+            </div>
+            <p class="location" id="about-location"></p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index">02 / ПРОЕКТЫ</span>
+          <h2>Что я сделал</h2>
+          <p class="section-desc">Пока что, еденичный проект, дальше больше.</p>
+        </div>
+        <div class="filters" id="project-filters" role="group" aria-label="Фильтр проектов по технологии"></div>
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="links">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index">03 / ССЫЛКИ</span>
+          <h2>Ещё немного</h2>
+          <p class="section-desc">Где меня можно найти.</p>
+        </div>
+        <div class="links-grid" id="links-grid"></div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container contact-inner reveal">
+        <div>
+          <span class="section-index">04 / КОНТАКТ</span>
+          <h2>Вопросы? Есть почта, чисто для галочки.</h2>
+          <p>Напишите — не факт что отвечу.</p>
+        </div>
+        <div class="contact-actions">
+          <a class="btn btn-primary" id="contact-mail" href="mailto:hello@example.com">Написать на почту <span aria-hidden="true">↗</span></a>
+          <button class="btn btn-ghost" type="button" id="copy-email" data-email="hello@example.com">Скопировать адрес</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span id="footer-text"></span>
+      <a href="#top">Наверх ↑</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
