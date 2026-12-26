@@ -41,7 +41,7 @@ window.SITE_DATA = {
     {
       title: "Hawokgram",
       description: "Быстрый, кастомизируемый, но все тотже Aspectgram",
-      tags: ["JavaScript", "PWA"],
+      tags: ["Java", "Kotlin", "Opencode"],
       TGCh: "https://t.me/HawokGram",
       
     },
